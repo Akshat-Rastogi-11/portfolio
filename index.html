@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshat Rastogi — Software Engineer</title>
+  <meta name="description" content="Senior Software Developer with 4+ years of experience in Java, AWS, and distributed systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">A<span>R</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact" class="nav__links-cta">Let's Talk</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero" id="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__content">
+      <div class="hero__visual">
+        <canvas id="heroCanvas"></canvas>
+        <div class="hero__visual-words">
+          <span>Systems</span>
+          <span>Architecture</span>
+          <span>Scale</span>
+          <span>AI</span>
+          <span>Microservices</span>
+          <span>Pipelines</span>
+        </div>
+      </div>
+      <div class="hero__badge">Available for opportunities</div>
+      <h1 class="hero__name">
+        <span class="hero__line">Akshat</span>
+        <span class="hero__line hero__line--accent">Rastogi<span class="hero__dot">.</span></span>
+      </h1>
+      <p class="hero__title">Senior Software Engineer</p>
+      <p class="hero__summary">
+        I build <em>scalable distributed systems</em> and <em>AI-integrated platforms</em>
+        at companies like Oracle and Amazon — turning complex problems into elegant,
+        production-grade solutions.
+      </p>
+      <div class="hero__cta">
+        <a href="#contact" class="btn btn--primary">
+          <span>Get in Touch</span>
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 8h14M9 2l6 6-6 6"/></svg>
+        </a>
+        <a href="#experience" class="btn btn--ghost">View My Work</a>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <div class="hero__stat-row">
+            <span class="hero__stat-number" data-target="4">0</span><span class="hero__stat-suffix">+</span>
+          </div>
+          <span class="hero__stat-label">Years Experience</span>
+        </div>
+        <div class="hero__stat">
+          <div class="hero__stat-row">
+            <span class="hero__stat-number" data-target="100">0</span><span class="hero__stat-suffix">+</span>
+          </div>
+          <span class="hero__stat-label">Enterprise Customers</span>
+        </div>
+        <div class="hero__stat">
+          <div class="hero__stat-row">
+            <span class="hero__stat-number" data-target="3">0</span>
+          </div>
+          <span class="hero__stat-label">Companies</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <div class="hero__scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section__label">01 — About</div>
+      <h2 class="section__heading">Crafting systems that <br/><em>scale and endure</em></h2>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>
+            I'm a software engineer who thrives at the intersection of
+            <strong>system design</strong> and <strong>pragmatic execution</strong>.
+            Currently at Oracle as a Software Engineer 3, I architect distributed
+            job scheduling systems, API gateways, and enterprise-grade migration
+            tooling that serves 100+ customers.
+          </p>
+          <p>
+            My time at Amazon (AWS) taught me the value of
+            <strong>customer-obsessed engineering</strong> — building real-time data
+            pipelines and microservices that cut latency by double digits. I hold a
+            B.E. from BITS Pilani and am deeply invested in clean architecture,
+            developer productivity, and the thoughtful integration of AI into
+            engineering workflows.
+          </p>
+        </div>
+        <div class="about__details">
+          <div class="about__detail">
+            <span class="about__icon">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="7"/><path d="M9 5v4l3 3"/></svg>
+            </span>
+            <div>
+              <span class="about__label">Currently</span>
+              <span class="about__value">Software Engineer 3, Oracle</span>
+            </div>
+          </div>
+          <div class="about__detail">
+            <span class="about__icon">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 9.354a4 4 0 0 1 0 0M9 2l.001 14M4.5 5.5l9 7M4.5 12.5l9-7"/><circle cx="9" cy="9" r="8"/></svg>
+            </span>
+            <div>
+              <span class="about__label">Location</span>
+              <span class="about__value">Bengaluru, India</span>
+            </div>
+          </div>
+          <div class="about__detail">
+            <span class="about__icon">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h16v13H2z"/><path d="M2 7h16"/></svg>
+            </span>
+            <div>
+              <span class="about__label">Education</span>
+              <span class="about__value">BITS Pilani — B.E. (8.17 GPA)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section class="section section--dark" id="experience">
+    <div class="container">
+      <div class="section__label section__label--light">02 — Experience</div>
+      <h2 class="section__heading section__heading--light">Where I've <em>made impact</em></h2>
+      <div class="exp__grid">
+
+        <article class="exp-card exp-card--featured">
+          <div class="exp-card__header">
+            <div class="exp-card__company-row">
+              <h3 class="exp-card__company">Oracle</h3>
+              <span class="exp-card__badge">Current</span>
+            </div>
+            <p class="exp-card__role">Software Engineer 3</p>
+            <span class="exp-card__meta">Oct 2025 — Present &middot; Bengaluru</span>
+          </div>
+          <ul class="exp-card__list">
+            <li>Led design of a <strong>distributed Job Scheduling System</strong> with durable state and worker orchestration — <span class="highlight">reducing upgrade duration by 7%</span></li>
+            <li>Integrated <strong>API Gateway</strong> for EM modernization — <span class="highlight">cutting p95 API latency by 18%</span></li>
+          </ul>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-card__header">
+            <h3 class="exp-card__company">Oracle</h3>
+            <p class="exp-card__role">Software Engineer 2</p>
+            <span class="exp-card__meta">Jul 2022 — Sep 2025 &middot; Bengaluru</span>
+          </div>
+          <ul class="exp-card__list">
+            <li>Built <strong>Cross Platform Migration</strong> utility — <span class="highlight">80% less manual effort</span> for 100+ customers across 10M+ rows</li>
+            <li>Edition-actualization automation framework — <span class="highlight">trimmed patching time by 20%</span></li>
+            <li>Automated DB review checks — <span class="highlight">85% fewer latency regressions</span></li>
+            <li>Led <strong>AI-assisted coding</strong> adoption — <span class="highlight">60% faster development</span></li>
+            <li>Mentored engineers through architecture walkthroughs and ownership handover</li>
+          </ul>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-card__header">
+            <h3 class="exp-card__company">Amazon (AWS)</h3>
+            <p class="exp-card__role">Software Development Intern</p>
+            <span class="exp-card__meta">Jan 2022 — Jun 2022 &middot; Hyderabad</span>
+          </div>
+          <ul class="exp-card__list">
+            <li>Built microservice for <strong>headcount trend visualization</strong> — <span class="highlight">12% latency reduction</span></li>
+            <li>End-to-end <strong>data pipeline</strong> on AWS for real-time dashboards</li>
+            <li>Reduced network calls from 12 to 1 — <span class="highlight">91.67% efficiency gain</span></li>
+          </ul>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-card__header">
+            <h3 class="exp-card__company">Oracle</h3>
+            <p class="exp-card__role">Software Engineering Intern</p>
+            <span class="exp-card__meta">Jun 2021 — Jul 2021 &middot; Bengaluru</span>
+          </div>
+          <ul class="exp-card__list">
+            <li>Migrated APIs to <strong>reactive, non-blocking flows</strong> — <span class="highlight">31% latency cut</span></li>
+            <li>Optimized async HTTP client options for production readiness</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section__label">03 — Projects</div>
+      <h2 class="section__heading">Things I've <em>built</em></h2>
+      <div class="projects__grid">
+
+        <article class="project-card project-card--wide">
+          <div class="project-card__number">01</div>
+          <div class="project-card__body">
+            <span class="project-card__date">Dec 2025 — Jan 2026</span>
+            <h3 class="project-card__title">Appliance Chatbot</h3>
+            <p class="project-card__desc">
+              Stateful RAG architecture using LangGraph with intent routing,
+              persona memory, and LLM-powered summarization — eliminating
+              hallucinated recommendations through hybrid retrieval.
+            </p>
+            <ul class="project-card__highlights">
+              <li>Semantic vector search + rule-based filters for accurate grounding</li>
+              <li>Conversation-driven decision logic with tiered retrieval strategies</li>
+            </ul>
+            <div class="project-card__tags">
+              <span>LangGraph</span><span>RAG</span><span>Postgres</span><span>Python</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__number">02</div>
+          <div class="project-card__body">
+            <span class="project-card__date">2022</span>
+            <h3 class="project-card__title">Real-Time Dashboards</h3>
+            <p class="project-card__desc">
+              End-to-end AWS data pipeline enabling dynamic headcount
+              trend visualization — reducing 12 network calls to 1.
+            </p>
+            <div class="project-card__tags">
+              <span>Java</span><span>Spring Boot</span><span>AWS</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__number">03</div>
+          <div class="project-card__body">
+            <span class="project-card__date">2022 — 2025</span>
+            <h3 class="project-card__title">Migration Toolkit</h3>
+            <p class="project-card__desc">
+              Cross-platform utility automating Oracle EM repository
+              migration — 10M+ rows, 500GB+ data, 100+ customers.
+            </p>
+            <div class="project-card__tags">
+              <span>Java</span><span>PL/SQL</span><span>Oracle DB</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section section--dark" id="skills">
+    <div class="container">
+      <div class="section__label section__label--light">04 — Skills</div>
+      <h2 class="section__heading section__heading--light">My <em>toolkit</em></h2>
+      <div class="skills__grid">
+        <div class="skill-group">
+          <h3 class="skill-group__title">Languages</h3>
+          <div class="skill-group__tags">
+            <span>Java</span><span>Python</span><span>Go</span><span>C/C++</span><span>JavaScript</span><span>SQL</span><span>HTML/CSS</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group__title">Frameworks</h3>
+          <div class="skill-group__tags">
+            <span>Spring Boot</span><span>React</span><span>Node.js</span><span>Hibernate</span><span>JUnit</span><span>LangGraph</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group__title">Cloud & Tools</h3>
+          <div class="skill-group__tags">
+            <span>AWS</span><span>Git</span><span>Maven</span><span>Oracle DB</span><span>IntelliJ</span><span>VS Code</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group__title">Domains</h3>
+          <div class="skill-group__tags">
+            <span>Distributed Systems</span><span>Microservices</span><span>REST APIs</span><span>Data Pipelines</span><span>RAG / AI</span><span>Agile</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container contact__container">
+      <div class="section__label">05 — Contact</div>
+      <h2 class="section__heading contact__heading">Let's build <br/><em>something great</em><span class="hero__dot">.</span></h2>
+      <p class="contact__lead">
+        Whether you have a project in mind, a role to discuss, or just want
+        to connect — I'd love to hear from you.
+      </p>
+      <div class="contact__links">
+        <a href="#" class="contact-link" id="emailLink">
+          <span class="contact-link__label">Email</span>
+          <span class="contact-link__value" id="emailValue">Loading...</span>
+          <svg class="contact-link__arrow" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 15L15 5M15 5H8M15 5v7"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/rastogi-akshat" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <span class="contact-link__label">LinkedIn</span>
+          <span class="contact-link__value">linkedin.com/in/rastogi-akshat</span>
+          <svg class="contact-link__arrow" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 15L15 5M15 5H8M15 5v7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__logo">AR</span>
+      <p>&copy; 2026 Akshat Rastogi</p>
+      <div class="footer__links">
+        <a href="#" id="footerEmail">Email</a>
+        <a href="https://linkedin.com/in/rastogi-akshat" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
